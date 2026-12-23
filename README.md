@@ -1,6 +1,41 @@
-# SaathChalo
+<h1 align="center">
+  <img src="docs/assets/logo.svg" width="88" height="88" alt=""><br>
+  SaathChalo
+</h1>
 
-A carpooling app for office colleagues in Pakistan: drivers post their commute once, riders see real seat counts, and the group keeps one record of who owes whom for fuel.
+<p align="center"><b>A carpooling app for office colleagues in Pakistan: drivers post their commute once, riders see real seat counts, and the group keeps one record of who owes whom for fuel.</b></p>
+
+<p align="center">
+  <img alt="Expo SDK 58" src="https://img.shields.io/badge/Expo-SDK%2058-000020?style=flat-square&logo=expo&logoColor=white">
+  <img alt="React Native 0.88" src="https://img.shields.io/badge/React%20Native-0.88-61DAFB?style=flat-square&logo=react&logoColor=black">
+  <img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript-strict-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="Google Maps Platform" src="https://img.shields.io/badge/Google%20Maps-Platform-4285F4?style=flat-square&logo=googlemaps&logoColor=white">
+  <img alt="Cloudflare Workers and D1" src="https://img.shields.io/badge/API-Cloudflare%20Workers%20%2B%20D1-F38020?style=flat-square&logo=cloudflare&logoColor=white">
+</p>
+
+<p align="center">
+  <a href="#architecture"><b>Architecture</b></a> ·
+  <a href="docs/architecture.md"><b>All diagrams</b></a> ·
+  <a href="docs/decisions.md"><b>Decisions</b></a> ·
+  <a href="#why-the-code-is-private"><b>Why the code is private</b></a>
+</p>
+
+<table>
+  <tr>
+    <td width="25%"><img src="docs/assets/screens/home-light.png" alt="Home: a map, the where-to search, saved places and tomorrow's confirmed ride"></td>
+    <td width="25%"><img src="docs/assets/screens/ride-light.png" alt="Ride detail: the route with numbered pickup spots, seats left, the driver and car, and a Request standing seat button"></td>
+    <td width="25%"><img src="docs/assets/screens/ride-day-dark.png" alt="Ride day in dark mode: the driver is 6 minutes from the pickup spot, with the car, number plate, Call and WhatsApp"></td>
+    <td width="25%"><img src="docs/assets/screens/widgets-light.png" alt="Previews of the Dynamic Island, the Lock Screen Live Activity and home screen widgets"></td>
+  </tr>
+  <tr>
+    <td>Home</td>
+    <td>A ride and its pickup spots</td>
+    <td>Ride day, dark mode</td>
+    <td>Widgets and Live Activity</td>
+  </tr>
+</table>
+
+<p align="center"><sub>Screens from the app running on sample data. The people are invented and the phone number is blurred.</sub></p>
 
 > This repository holds documentation and architecture diagrams only. The application source is private. See [Why the code is private](#why-the-code-is-private).
 
